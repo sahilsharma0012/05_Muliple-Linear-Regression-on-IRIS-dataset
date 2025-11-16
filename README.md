@@ -1,0 +1,1 @@
+In this notebook, I covered multiple linear regression, how multiple independent variable predict dependent variable. 
